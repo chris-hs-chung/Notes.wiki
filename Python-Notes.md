@@ -4,9 +4,9 @@
 
 <br>  
 
-**list.append()**  
+**list.append( c)**  
 
-* Append an item at the back of the list.  
+* Append item 'c' at the back of the list.  
 
 <br>  
 
