@@ -71,3 +71,12 @@ print( list( zip( color, shape)))
 
 <br>  
 
+***
+
+### **Loops**  
+
+<br>
+
+How to control infinite loops:  
+
+* Use `break` to break out of loops.
