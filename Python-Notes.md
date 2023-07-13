@@ -4,18 +4,18 @@
 
 <br>  
 
-**list.append( c)**  
+**list.append( item)**  
 
-* Append item 'c' at the back of the list.  
+* Append the item at the back of the list.  
 
 <br>  
 
-**list.remove()**  
+**list.remove( item)**  
 * Remove the first occurrence of the item.  
 
 <br>  
 
-**list.count(item)**  
+**list.count( item)**  
 
 * Count of the number of items in the list.  
 
