@@ -1,3 +1,3 @@
-# Python Notes
+# Basic Syntax
 
 g
