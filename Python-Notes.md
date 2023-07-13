@@ -80,3 +80,4 @@ print( list( zip( color, shape)))
 How to control infinite loops:  
 
 * Use `break` to break out of loops.
+* Use `continue` to continue to immediately jump to the next iteration, without completing the other statements that follow.
