@@ -41,6 +41,18 @@
 
 <br>  
 
+**List Comprehensions**  
+* Create a list in one line of code.
+```
+numbers = [0, 1, 2, 3, 4, 5]
+evens = [x * 2 for x in numbers]
+print(evens)
+```
+> [0, 2, 4, 6, 8, 10]  
+
+<br>  
+
+
 ### Python Functions  
 
 <br>  
