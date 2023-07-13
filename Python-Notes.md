@@ -92,4 +92,19 @@ print( list( zip( color, shape)))
 How to control infinite loops:  
 
 * Use `break` to break out of loops.
-* Use `continue` to immediately jump to the next iteration in the for or while loop, without completing the other statements that follow.
+* Use `continue` to immediately jump to the next iteration in the for or while loop, without completing the other statements that follow.  
+
+<br>  
+
+***
+
+<br>  
+
+### Functions  
+
+<br>
+
+Types of Arguments/ Parameters  
+* positional arguments - When the last parameter has a default value, and when the function call doesn't include it, we call the parameters "positional arguments".  
+* default arguments - In the function definition, parameters can have default values, which don't have to be included in function calls.
+* keyword arguments - In a function call, the parameters can be set to a value using `=`, and they don't have to be in positional order.
