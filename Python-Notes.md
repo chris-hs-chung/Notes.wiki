@@ -56,3 +56,18 @@
 **sorted( list)**  
 
 * Creates a new sorted list.  
+
+<br>  
+
+**zip()**  
+
+* Two or more lists are turned into a single list. Each item is paired into a tuple
+```
+color = ['blue', 'red', 'white']
+shape = ['circle', 'square', 'triangle']
+print( list( zip( color, shape)))
+```
+> [('blue', 'circle'), ('red', 'square'), ('white', 'triangle')]  
+
+<br>  
+
