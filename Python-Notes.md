@@ -5,31 +5,15 @@
 <br>  
 
 **list.append()**  
-* Append an item at the back of the list.
-```
-fruit = ['strawberry', 'apple', 'kiwi', 'apple']  
-fruit.append('banana')
-print(fruit)
-```
-> ['strawberry', 'apple', 'kiwi', 'apple', 'banana']
-  
+
+* Append an item at the back of the list.  
+
 <br>  
-
-***
-
 
 **list.remove()**  
 * Remove the first occurrence of the item.  
-```
-fruit = ['strawberry', 'apple', 'kiwi', 'apple', 'banana']
-fruit.remove('apple')
-print(fruit)
-```
-> ['strawberry',  'kiwi', 'apple', 'banana']
 
 <br>  
-
-***  
 
 **list.count(item)**  
 
@@ -50,3 +34,12 @@ print(fruit)
 
 <br>  
 
+### Python Functions  
+
+<br>  
+
+**range()**  
+
+* range( start, stop, step)
+* `list( range(10))` 
+  * The list function is used to output [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
