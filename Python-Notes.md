@@ -84,6 +84,8 @@ print( list( zip( color, shape)))
 
 <br>  
 
+For more built-in functions, <a href="https://docs.python.org/3/library/functions.html" target="_blank">visit</a>
+
 ***
 
 ### **Loops**  
