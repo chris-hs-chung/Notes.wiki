@@ -34,6 +34,13 @@
 
 <br>  
 
+**list. sort()**  
+
+* Sort a list in ascending order  
+* Use `list.sort(reverse = True)` to sort in descending order  
+
+<br>  
+
 ### Python Functions  
 
 <br>  
@@ -42,4 +49,10 @@
 
 * range( start, stop, step)
 * `list( range(10))` 
-  * The list function is used to output [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  * The list function is used to output [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]  
+
+<br>  
+
+**sorted( list)**  
+
+* Creates a new sorted list.  
