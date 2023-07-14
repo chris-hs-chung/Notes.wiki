@@ -15,7 +15,7 @@
 `$ git init` - Initialize a Git repository  
 <br>
 
-`$ git status` - Check the status of any changes.  
+`$ git status` - Check file changes staged for commit and untracked files.
 <br>
 
 `$ git add <filename>` - Add files to staging area to track them.  
