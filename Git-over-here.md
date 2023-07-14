@@ -1,3 +1,6 @@
+https://education.github.com/git-cheat-sheet-education.pdf  
+
+<br>
 
 **Basic Git Workflow**
 1. Working Directory
