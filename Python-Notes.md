@@ -47,11 +47,9 @@ evens = [x * 2 for x in numbers]
 print(evens)
 ```
 > [0, 2, 4, 6, 8, 10]  
-
 <br>  
 
-***
-
+***  
 <br>
 
 ### Built-in Python Functions  
@@ -113,4 +111,20 @@ How to control infinite loops:
 Types of Arguments/ Parameters  
 * positional arguments - When the last parameter has a default value, and when the function call doesn't include it, we call the parameters "positional arguments".  
 * default arguments - In the function definition, parameters can have default values, which don't have to be included in function calls.
-* keyword arguments - In a function call, the parameters can be set to a value using `=`, and they don't have to be in positional order.
+* keyword arguments - In a function call, the parameters can be set to a value using `=`, and they don't have to be in positional order.  
+
+<br>  
+***  
+
+### String Methods  
+
+<br>  
+
+**String .format()**  
+```
+msg1 = 'Fred scored {} out of {} points.'.format(3, 10)
+print(msg1)  
+```
+`Fred scored 3 out of 10 points.`  
+<br>
+
