@@ -114,6 +114,7 @@ Types of Arguments/ Parameters
 * keyword arguments - In a function call, the parameters can be set to a value using `=`, and they don't have to be in positional order.  
 
 <br>  
+
 ***  
 
 ### String Methods  
@@ -126,5 +127,36 @@ msg1 = 'Fred scored {} out of {} points.'.format(3, 10)
 print(msg1)  
 ```
 `Fred scored 3 out of 10 points.`  
+<br>
+
+**String. lower()**  
+<br>
+
+**String. upper()**  
+<br>
+
+**String. title()**  
+<br>
+
+**String. strip()**  
+* Remove white space or delimiter from the beginning and end of a string.  
+<br>
+
+**String. split()**
+* Turn a string into a list of items that were split by whitespace.
+* It can also be split with a delimiter.  
+<br>
+
+**String. find(s)**
+* Returns the index of the first occurrence of the string passed into the argument.
+* If there is no occurrence, then a -1 is returned. 
+<br>
+
+**String. replace(a, b)**  
+*'b' replaces any occurrence of 'a' in the string.  
+<br>
+
+**" ". join([some_list])**  
+* Joins the items in the list by the delimiter.  
 <br>
 
