@@ -33,3 +33,10 @@ https://education.github.com/git-cheat-sheet-education.pdf
 `$ git log` - Shows the history of previous commits. It can be used to refer back to an earlier version.  
 <br>
 
+`git clone <ssh>` - clone/ download repository on local machine.  
+<br>
+
+`git push origin main` - Update the repository.  
+<br>
+
+aaa
