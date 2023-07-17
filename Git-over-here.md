@@ -11,8 +11,7 @@ https://education.github.com/git-cheat-sheet-education.pdf
     * place the files that are ready to commit
 3. Repository
     * Commit the files with `git commit`
-    * Changes are saved to the repository as a commit.
-
+    * Push the files to the repo with `git push origin main`
 <br>
 
 `$ git init` - Initialize a Git repository  
